@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pizza Hand Tracking</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Pizza Hand Tracking</h1>
+    <input type="file" id="video_input"/>
+    <button onclick="processVideo()">معالجة الفيديو</button>
+    <div>
+        <div style="position: relative; display: inline-block;">
+            <canvas id="overlay" width="800" height="450" style="background:#000;"></canvas>
+        </div>
+    <div>عدد المخالفات: <span id="violations">0</span></div>
+    <div id="doneMsg" style="display:none;color:green;">تحليل الفيديو انتهى. العدد النهائي: <span id="final_vio"></span></div>
+</div>
+<script src="/static/script.js"></script>
+</body>
+</html>

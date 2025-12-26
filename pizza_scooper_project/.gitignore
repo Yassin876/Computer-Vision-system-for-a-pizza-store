@@ -1,0 +1,87 @@
+# ================================
+# Python
+# ================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+
+# ================================
+# Virtual Environment
+# ================================
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ================================
+# IDEs & Editors
+# ================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ================================
+# OS files
+# ================================
+.DS_Store
+Thumbs.db
+
+# ================================
+# Models & Weights (YOLO / CV)
+# ================================
+*.pt
+*.onnx
+*.engine
+*.weights
+models/
+checkpoints/
+
+# ================================
+# Videos & Images (Datasets / Tests)
+# ================================
+*.mp4
+*.avi
+*.mov
+*.mkv
+videos/
+data/
+dataset/
+datasets/
+images/
+frames/
+
+# ================================
+# Outputs & Results
+# ================================
+runs/
+outputs/
+results/
+logs/
+predictions/
+
+# ================================
+# RabbitMQ / Temp Files
+# ================================
+*.tmp
+*.cache
+temp/
+tmp/
+
+# ================================
+# Jupyter
+# ================================
+.ipynb_checkpoints/
+
+# ================================
+# Config Secrets
+# ================================
+.env
+.env.local
+.env.dev
+.env.prod
